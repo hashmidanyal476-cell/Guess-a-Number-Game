@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #1E1B4B; 
+    text-align: center;
+    display: flex;
+    justify-content: center;
+  margin: 5rem;
+}
+
+h1{
+    color: orange;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 1rem;
+}
+
+p{
+    color:#94A3B8;
+    font-size: 1.1rem
+}
+
+.container{
+    height: 570px;
+    width: 500px;
+    background-color: #161533;
+    border: 1px solid #312E81;
+    border-radius: 16px;
+    box-shadow: 0 0 6px #F8FAFC;
+}
+
+input{
+    font-size: 1.2rem;
+    padding: 8px;
+    border-radius: 10px;
+    background-color: #052E16;
+    border: 1px solid rgb(255, 208, 0);
+    color: rgb(255, 208, 0);
+    box-shadow: 0 0 2px rgb(255, 208, 0);
+    margin: 2rem;
+}
+
+.you-comp{
+    display:flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    gap: 7rem;
+    
+}
+
+#pa2{
+    color: #4F46E5;
+    font-weight: bold;
+}
+
+#pa3{
+    color: #F97316;
+    font-weight: bold;
+}
+
+.boxes{
+    display:flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    margin-top:1rem;
+}
+
+.bb{
+    height: 100px;
+    width: 100px;
+    background-color: #0F172A ;
+    border-radius: 10px;
+}
+
+.user-box{
+     border: 1px solid #4F46E5;
+     color:#E0E7FF;
+     font-weight: bolder;
+     line-height: 100px;
+     font-size: 3rem;
+}
+
+.comp-box{
+     border: 1px solid #F97316;
+     color:#FED7AA;
+     font-weight: bolder;
+     line-height: 100px;
+     font-size: 3rem;
+     margin-bottom: 3rem;
+}
+
+#vs{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: orange;
+    margin-top: 2rem;
+    font-size : 2rem;
+}
+
+.msg-container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 300px;
+    background-color: #052E16;
+    border: 2px solid #22C55E;
+    border-radius: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 5px;
+    margin-left: 6rem;
+}
+
+#msg{
+    font-size:1.2rem;
+    color: #4ade80;
+    font-weight: bolder;
+}
+
+button{
+    background-color: #6366F1;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    padding: 14px;
+    color: white;
+    margin: 2rem;
+    box-shadow: 0 0 10px white;
+}
